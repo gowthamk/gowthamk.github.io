@@ -4,8 +4,20 @@ title: Publications
 permalink: /publications/
 ---
 
-
 <div class="publications">
+<h2>2027</h2>
+<p class="pub-item">
+  <div class="pub-title">
+  Real Ideals: Symbolic Verification of Simulation-Based Security
+  </div>
+  (Kirby Linvill and Gowtham Kaki)
+  <ul>
+    <li>
+       ACM SIGPLAN Conference on Principles of Programming Languages (POPL'27) [<a href="{% link docs/popl27.pdf %}">Pre-print</a>]
+    </li>
+  </ul>
+</p>
+
 <h2>2026</h2>
 <p class="pub-item">
   <div class="pub-title">
